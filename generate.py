@@ -1,13 +1,13 @@
 """Contest entry for "The One-Sentence Office Joke-Off".
 
 One original office-life joke in exactly one sentence:
-meetings, emails, stray thoughts, and rent on a calendar invite.
-Writes the entry line to /output/entry.txt (UTF-8, newline-terminated).
+a suggestion box, a shredder, and morale processed at record speed.
+Writes the entry line to /output/entry.txt (UTF-8, ending with a newline).
 """
 
 import os
 
-LINE = "Our meeting could have been an email, but the email could have been a thought, and now forty people are paying rent on a calendar invite."
+LINE = "We replaced the suggestion box with a shredder to cut out the middleman, and morale has never been processed faster."
 OUTPUT_PATH = "/output/entry.txt"
 
 
